@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-asset-base="../">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Jharokha Fine Dine Restaurant, Burhanpur</title>
+    <meta
+      name="description"
+      content="Photo gallery of Jharokha Fine Dine Restaurant rooftop terrace, air-conditioned banquet hall, and pure-vegetarian dishes."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="internal-loader-bar" id="internalLoaderBar" aria-hidden="true"></div>
+    <div class="internal-pulse-badge" id="internalPulseBadge" aria-hidden="true">
+      <span id="internalPulseText">Jharokha Concierge</span>
+    </div>
+
+    <header class="site-header solid-subpage" id="siteHeader">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand-logo" aria-label="Jharokha Fine Dine Home">
+          <svg class="brand-arch" viewBox="0 0 48 48" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M9 43V22C9 15 14 12 18 9C21 7 22.5 5.5 24 4C25.5 5.5 27 7 30 9C34 12 39 15 39 22V43H9Z" />
+            <path d="M15 43V24C15 18 19.5 14.5 24 11C28.5 14.5 33 18 33 24V43" />
+            <circle cx="24" cy="26" r="2.2" fill="currentColor" />
+          </svg>
+          <span class="brand-name">JHAROKHA</span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="menu.html" class="nav-link">Menu</a>
+          <a href="gallery.html" class="nav-link active">Gallery</a>
+          <a href="banquet.html" class="nav-link">Banquet</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <div class="nav-order-cta">
+            <span class="nav-order-label">Order Online</span>
+            <a href="https://www.zomato.com/" target="_blank" rel="noopener noreferrer" class="btn btn-zomato btn-sm">Zomato</a>
+            <a href="https://www.swiggy.com/" target="_blank" rel="noopener noreferrer" class="btn btn-swiggy btn-sm">Swiggy</a>
+          </div>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:+919826045033" class="header-phone" aria-label="Call Jharokha">+91 98260 45033</a>
+          <a href="contact.html" class="btn btn-gold btn-sm">Reserve Table</a>
+          <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mainNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="subpage-main">
+      <section class="section-dark gallery-section" id="gallery">
+        <div class="container">
+          <div class="gallery-header reveal-up revealed">
+            <div>
+              <span class="section-kicker gold-kicker">VISUAL CHRONICLES</span>
+              <h1 class="section-title light-title">Our <em>Gallery</em></h1>
+            </div>
+            <div>
+              <p class="gallery-intro">
+                Step inside our warm evening dining room, breezy rooftop terrace, and grand banquet celebrations in Burhanpur.
+              </p>
+              <a
+                href="https://maps.google.com/?q=Jharokha+Fine+Dine+Restaurant+Sindhi+Basti+Burhanpur"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light btn-sm gallery-maps-btn"
+              >
+                View Photos on Google Maps ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-masonry" id="galleryMasonry"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom">
+        <p>© <span id="footerYear">2026</span> Jharokha Fine Dine Restaurant, Burhanpur. All Rights Reserved.</p>
+        <div class="footer-socials">
+          <a href="../index.html">Home</a><span aria-hidden="true">·</span>
+          <a href="about.html">About</a><span aria-hidden="true">·</span>
+          <a href="menu.html">Menu</a><span aria-hidden="true">·</span>
+          <a href="banquet.html">Banquet</a><span aria-hidden="true">·</span>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery preview" hidden>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Image">×</button>
+      <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="" referrerpolicy="no-referrer" />
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "jharokha-fine-dine-static",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node scripts/build.js",
+    "preview": "node server.js",
+    "clean": "rm -rf dist",
+    "lint": "node scripts/lint.js",
+    "test": "node --test js/*.test.js"
+  }
+}
